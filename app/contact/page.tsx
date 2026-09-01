@@ -197,7 +197,7 @@ export default function ContactPage() {
                         required 
                         value={formData.fullName}
                         onChange={(e) => setFormData({ ...formData, fullName: e.target.value })}
-                        placeholder="e.g. Lord Alexander Vance"
+                        placeholder="Ahmed Aadan"
                         className="w-full px-4 py-3 sm:py-3.5 rounded-xl bg-cream/30 border border-gray-300 focus:border-gold focus:ring-1 focus:ring-gold outline-none transition-all text-sm text-forest placeholder:text-gray-400"
                       />
                     </div>
@@ -211,7 +211,7 @@ export default function ContactPage() {
                         required 
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                        placeholder="vance@estate.com"
+                        placeholder="ahmed@example.com"
                         className="w-full px-4 py-3 sm:py-3.5 rounded-xl bg-cream/30 border border-gray-300 focus:border-gold focus:ring-1 focus:ring-gold outline-none transition-all text-sm text-forest placeholder:text-gray-400"
                       />
                     </div>
