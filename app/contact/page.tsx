@@ -335,42 +335,6 @@ export default function ContactPage() {
         </div>
       </section>
 
-      {/* ================= INTERACTIVE LOCATION & TRAVEL HUB ================= */}
-      <section className="py-20 bg-white border-t border-gray-200">
-        <div className="max-w-7xl mx-auto px-6">
-          
-          <SectionHeading 
-            eyebrow="Arrival & Access"
-            title="Locate The Estate" 
-            subtitle="Conveniently accessible via private charter airstrips and luxury ground transfers."
-            align="center"
-          />
-
-          {/* Interactive Map */}
-          <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-gray-200 h-[480px] w-full">
-            <iframe
-              title="Safari Hotel Hargeisa Location"
-              src="https://www.google.com/maps?q=JigJiga+yar,Hargeisa,07553&z=16&output=embed"
-              className="w-full h-full"
-              allowFullScreen
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-            />
-            <div className="absolute bottom-6 left-6 right-6 md:right-auto md:max-w-sm bg-white/95 backdrop-blur-md p-5 rounded-2xl shadow-2xl border border-white/50">
-              <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-lg bg-gold text-forest font-serif font-bold flex items-center justify-center text-lg">S</div>
-                <div>
-                  <h4 className="font-serif font-bold text-forest">Safari Hotel Hargeisa</h4>
-                   <p className="text-xs text-gray-500">JigJiga yar, Hargeisa, 07553</p>
-                </div>
-              </div>
-              <p className="text-xs text-charcoal/70 mt-3">Open 24/7 • Call 2 573333</p>
-            </div>
-          </div>
-
-        </div>
-      </section>
-
       {/* ================= CTA BANNER ================= */}
       <section className="py-20 bg-forest text-white text-center relative overflow-hidden">
         <div className="max-w-4xl mx-auto px-6 relative z-10">
